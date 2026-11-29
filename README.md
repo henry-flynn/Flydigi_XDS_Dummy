@@ -21,4 +21,4 @@ Dummy activator for XDS mode of Flydigi controller xhaptics engine.
 ## 免责声明
 
 本工具仅在本地创建标准的 DirectX 11 窗口与无声音频会话，**不读取、不修改、不注入任何游戏进程内存**，与游戏反作弊系统完全隔离。
-本工具基于 Gemini 4 Hydrogen 构建，本人一行代码也没写。
+本工具完全基于 Gemini 4 Hydrogen 构建，本人一行代码也没写，如果给你 OS 干炸了请详询 Google。
