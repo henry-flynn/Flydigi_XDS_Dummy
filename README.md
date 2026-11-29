@@ -1,6 +1,6 @@
 # Flydigi_XDS_Dummy
 
-用于绕过 **EasyAntiCheat (EAC)** 等内核级反作弊拦截，在《ACE COMBAT 8》等原生支持 DualSense 协议的游戏中强制激活飞智 **xHaptics 3.2 Beta** 虚拟 DualSense（XDS）总线的小工具。
+用于绕过 **EasyAntiCheat (EAC)** 等内核级反作弊拦截，在原生支持 DualSense 手柄协议的游戏中强制激活飞智 **xHaptics 3.2 Beta** 虚拟 DualSense（XDS 模式）总线的小工具。
 
 ## 实现原理
 
@@ -11,7 +11,7 @@
 ## 下载与使用步骤
 
 1. **下载成品**：前往右侧 **[Releases](../../releases)** 页面，下载最新版本的 `XdsHost.exe`。
-2. **绑定启动检测**：打开飞智 **xHaptics 3.2 Beta**，将《ACE COMBAT 8》（或其他 EAC 游戏）的启动检测路径指定为 `XdsHost.exe`。
+2. **绑定启动检测**：打开飞智 **xHaptics 3.2 Beta**，将你想启用 XDS 模式的游戏启动检测路径指定为 `XdsHost.exe`。
 3. **先开宿主再开游戏**：
    * 双击运行 `XdsHost.exe`，确认 xHaptics 已成功识别并拉起虚拟 DualSense 手柄。
    * **直接启动游戏覆盖此窗口即可（切勿最小化此窗口，否则 DXGI 挂起会导致手柄断连）**。
