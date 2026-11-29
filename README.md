@@ -1,5 +1,4 @@
 # Flydigi_XDS_Dummy
-Dummy activator for XDS mode of Flydigi controller xhaptics engine.
 
 用于绕过 **EasyAntiCheat (EAC)** 等内核级反作弊拦截，在《ACE COMBAT 8》等原生支持 DualSense 协议的游戏中强制激活飞智 **xHaptics 3.2 Beta** 虚拟 DualSense（XDS）总线的小工具。
 
@@ -20,5 +19,7 @@ Dummy activator for XDS mode of Flydigi controller xhaptics engine.
 
 ## 免责声明
 
-本工具仅在本地创建标准的 DirectX 11 窗口与无声音频会话，**不读取、不修改、不注入任何游戏进程内存**，与游戏反作弊系统完全隔离。
-本工具完全基于 Gemini 4 Hydrogen 构建，本人一行代码也没写，如果给你 OS 干炸了请详询 Google。
+本工具仅在本地创建标准的 DirectX 11 窗口与无声音频会话，**不读取、不修改、不注入任何游戏进程内存**，与游戏反作弊系统完全隔离。<br>
+本项目代码完全基于 Gemini 4 Hydrogen 构建，本人一行代码也没写，如果给你 OS 干炸了请详询 Google。<br>
+本人职业不是开发，不会经常维护 github 项目，所以如果您有 PR 的需求，请自行 fork 之后发布，感谢您对本项目感兴趣。<br>
+本项目不得用于任何商业用途。
