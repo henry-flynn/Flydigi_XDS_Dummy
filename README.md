@@ -44,6 +44,6 @@ cargo build --release --locked
 ## 免责声明
 
 本工具仅在本地创建标准的 DirectX 11 窗口、无声音频会话与飞智空间站 `xdshost.json` 游戏配置文件，**不读取、不修改、不注入任何游戏进程内存**，与游戏反作弊系统完全隔离。<br>
-本项目代码完全基于 Gemini 4 Hydrogen 构建，本人一行代码也没写，如果给你 OS 干炸了或游戏封号了请详询 Google。<br>
+本项目代码完全由 Gemini Antigravity 构建，本人一行代码也没写，如果给你 OS 干炸了或游戏封号了请详询 Google。<br>
 本人职业不是开发，不会经常维护 github 项目，所以如果您有 PR 的需求，请自行 fork 之后发布，感谢您对本项目感兴趣。<br>
 本项目不得用于任何商业用途。
