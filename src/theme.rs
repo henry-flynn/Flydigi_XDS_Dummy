@@ -54,11 +54,22 @@ pub fn apply_titlebar_theme(hwnd: HWND, dark: bool) {
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub struct ThemePalette {
     pub bg: COLORREF,
+    pub divider: COLORREF,
+    pub text_main: COLORREF,
     pub text_ok: COLORREF,
     pub text_wait: COLORREF,
     pub text_warn: COLORREF,
     pub text_err: COLORREF,
     pub text_sub: COLORREF,
+    pub slider_track: COLORREF,
+    pub slider_fill: COLORREF,
+    pub slider_thumb_bg: COLORREF,
+    pub slider_thumb_border: COLORREF,
+    pub pri_btn_bg: COLORREF,
+    pub pri_btn_hover: COLORREF,
+    pub pri_btn_pressed: COLORREF,
+    pub pri_btn_text: COLORREF,
+    pub pri_btn_border: COLORREF,
     pub btn_bg: COLORREF,
     pub btn_hover: COLORREF,
     pub btn_pressed: COLORREF,
@@ -77,11 +88,22 @@ impl ThemePalette {
         if dark {
             Self {
                 bg: rgb(32, 32, 32),
+                divider: rgb(56, 56, 62),
+                text_main: rgb(243, 243, 243),
                 text_ok: rgb(108, 203, 95),
                 text_wait: rgb(96, 205, 255),
                 text_warn: rgb(252, 225, 0),
                 text_err: rgb(255, 153, 164),
                 text_sub: rgb(204, 204, 204),
+                slider_track: rgb(64, 68, 78),
+                slider_fill: rgb(59, 130, 246),
+                slider_thumb_bg: rgb(245, 247, 250),
+                slider_thumb_border: rgb(59, 130, 246),
+                pri_btn_bg: rgb(37, 99, 235),
+                pri_btn_hover: rgb(29, 78, 216),
+                pri_btn_pressed: rgb(30, 64, 175),
+                pri_btn_text: rgb(255, 255, 255),
+                pri_btn_border: rgb(59, 130, 246),
                 btn_bg: rgb(196, 43, 28),
                 btn_hover: rgb(178, 39, 25),
                 btn_pressed: rgb(154, 32, 20),
@@ -96,11 +118,22 @@ impl ThemePalette {
         } else {
             Self {
                 bg: rgb(243, 243, 243),
+                divider: rgb(218, 218, 224),
+                text_main: rgb(26, 26, 26),
                 text_ok: rgb(15, 123, 15),
                 text_wait: rgb(0, 103, 192),
                 text_warn: rgb(157, 93, 0),
                 text_err: rgb(196, 43, 28),
                 text_sub: rgb(96, 96, 96),
+                slider_track: rgb(206, 210, 218),
+                slider_fill: rgb(37, 99, 235),
+                slider_thumb_bg: rgb(255, 255, 255),
+                slider_thumb_border: rgb(37, 99, 235),
+                pri_btn_bg: rgb(0, 103, 192),
+                pri_btn_hover: rgb(0, 90, 168),
+                pri_btn_pressed: rgb(0, 76, 144),
+                pri_btn_text: rgb(255, 255, 255),
+                pri_btn_border: rgb(0, 90, 168),
                 btn_bg: rgb(196, 43, 28),
                 btn_hover: rgb(178, 39, 25),
                 btn_pressed: rgb(154, 32, 20),
@@ -133,5 +166,7 @@ mod tests {
         assert_ne!(dark.text_ok, light.text_ok);
         assert_ne!(dark.text_wait, light.text_wait);
         assert_ne!(dark.sec_btn_bg, light.sec_btn_bg);
+        assert_ne!(dark.slider_track, light.slider_track);
+        assert_ne!(dark.pri_btn_bg, light.pri_btn_bg);
     }
 }
